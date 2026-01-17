@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Akash Aed-IT\\OneDrive\\Desktop\\Example\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+      "projectUniqueName": "C:\\Users\\Akash Aed-IT\\Source\\Repos\\webapplication\\WebApplication2\\WebApplication2.csproj",
       "projectName": "WebApplication2",
-      "projectPath": "C:\\Users\\Akash Aed-IT\\OneDrive\\Desktop\\Example\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+      "projectPath": "C:\\Users\\Akash Aed-IT\\Source\\Repos\\webapplication\\WebApplication2\\WebApplication2.csproj",
       "packagesPath": "C:\\Users\\Akash Aed-IT\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Akash Aed-IT\\OneDrive\\Desktop\\Example\\WebApplication2\\WebApplication2\\obj\\",
+      "outputPath": "C:\\Users\\Akash Aed-IT\\Source\\Repos\\webapplication\\WebApplication2\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
